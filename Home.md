@@ -49,3 +49,9 @@ Extract the contents of the downloaded zip to a folder, in this example we extra
 ![image](https://user-images.githubusercontent.com/100067284/154916489-d957a59d-c449-4e7c-a27e-a629e813a07f.png)
 
 ## Checking out and building the project
+1) Open a gitbash terminal, and create a folder you would like to checkout the project to. In this example we will use c:\projects
+
+2) Clone the karate_skeleton master branch by running the following command inside your projects folder:
+<pre>
+got clone https://github.com/oscarbonollo/karate_skeleton.git
+</pre>
