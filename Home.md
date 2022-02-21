@@ -59,4 +59,11 @@ git clone https://github.com/oscarbonollo/karate_skeleton.git
 The project should download successfully and will now be ready for import into IntelliJ
 ![image](https://user-images.githubusercontent.com/100067284/154918831-72ec39e9-6929-4655-8ad7-75362a1d4b5e.png)
 
-3) Open your IntelliJ, and click on Open -> double click on the location of your karate_skeleton/ folder.
+3) Open your IntelliJ, and click on Open -> double click on the location of your karate_skeleton/ folder. (trust project if prompted)
+![image](https://user-images.githubusercontent.com/100067284/154919324-972219b6-b1fe-4c0c-9430-74aa533a4faa.png)
+
+4) Go to the File -> Project Structure Menu in IntelliJ, make sure your Project Settings are as follows:
+![image](https://user-images.githubusercontent.com/100067284/154919577-ab6455fc-7268-439e-91ec-700b309f14b1.png)
+
+5) Same under SDK
+![image](https://user-images.githubusercontent.com/100067284/154919686-c514f2d0-5a7c-4f8b-84f8-e4b4a765bd09.png)
