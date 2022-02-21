@@ -88,4 +88,15 @@ Because we have included the gradle wrapper, you should technically not need to 
 This is also where we will show off the use of Annotations to run a particular feature file, or tests within a feature file:
 
 ### Option 1 - The Gradle Wrapper Method
+Open a new gitbash terminal, and type the following command inside your karate_skeleton/ folder
+<pre>
+gradle wrapper --gradle-version 6.7^C-distribution-type all
+</pre>
+
+Once this is completed, then run the project using the gradle wrapper bundled with the project from now on:
+<pre>
+./gradlew clean test -Dkarate.options"--tags @OpenWeather classpath:features" -Dkarate.env=myEnv -i
+</pre>
+
+You should then see the following summary, as well as be able to scroll up the logs in real-time that are generated on command line:
 
