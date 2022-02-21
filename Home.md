@@ -77,4 +77,8 @@ The project should download successfully and will now be ready for import into I
 8) Go to the src/test/java/core/KarateRunner.Java class and right click on it then select 'Run KarateRunner'
 ![image](https://user-images.githubusercontent.com/100067284/154920735-571e7241-6a92-4461-9f7a-bf44255c29ac.png)
 
+9) IntelliJ should automatically detect that you have Junit5 tests associated with this Class, and run as below with all three tests passing:
+![image](https://user-images.githubusercontent.com/100067284/154921173-53321cb2-2e44-4f6c-8eeb-b3c6896dfbfc.png)
+
+
 
