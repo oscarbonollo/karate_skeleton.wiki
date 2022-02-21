@@ -99,4 +99,7 @@ Once this is completed, then run the project using the gradle wrapper bundled wi
 </pre>
 
 You should then see the following summary, as well as be able to scroll up the logs in real-time that are generated on command line:
+![image](https://user-images.githubusercontent.com/100067284/154924906-d5abd195-81d2-4b6c-aefb-c78b3c89975e.png)
+
+Test reports will output to C:/projects/karate_skeleton/build/karate-reports/karate-summary.html
 
