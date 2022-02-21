@@ -65,5 +65,6 @@ The project should download successfully and will now be ready for import into I
 4) Go to the File -> Project Structure Menu in IntelliJ, make sure your Project Settings are as follows:
 ![image](https://user-images.githubusercontent.com/100067284/154919577-ab6455fc-7268-439e-91ec-700b309f14b1.png)
 
-5) Same under SDK
+5) Go to the SDK settings below and make sure they are the same as the following image:
 ![image](https://user-images.githubusercontent.com/100067284/154919686-c514f2d0-5a7c-4f8b-84f8-e4b4a765bd09.png)
+
