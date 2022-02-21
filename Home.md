@@ -18,30 +18,33 @@ https://github.com/oscarbonollo/karate_skeleton/tree/main/src/test/java/features
 1. Download and install Git for Windows Here:
 https://github.com/git-for-windows/git/releases/download/v2.35.1.windows.2/Git-2.35.1.2-64-bit.exe
 
-2. Download and install Amazon Corretto JDK11 here:
+2. Download and install latest IntelliJ Community for Windows here:
+https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows
+
+3. Download and install Amazon Corretto JDK11 here:
 https://corretto.aws/downloads/latest/amazon-corretto-11-x64-windows-jdk.msi
 
-3. In your Windows System Environment variables, verify your JAVA_HOME is set correctly to the location that Amazon Corretto 8 was installed as below: If this has not been added, please choose NEW and add it as below to your correct drive and install path.
+4. In your Windows System Environment variables, verify your JAVA_HOME is set correctly to the location that Amazon Corretto 8 was installed as below: If this has not been added, please choose NEW and add it as below to your correct drive and install path.
 ![image](https://user-images.githubusercontent.com/100067284/154906673-bbffffc1-3669-4624-b9a8-6d69a36f22bd.png)
 
-4. Verify your JAVA_HOME is set correctly in your Windows System Variables: If this has not been added, please choose NEW and add it as below to your correct drive and install path as below:
+5. Verify your JAVA_HOME is set correctly in your Windows System Variables: If this has not been added, please choose NEW and add it as below to your correct drive and install path as below:
 ![image](https://user-images.githubusercontent.com/100067284/154909543-523e87e3-8819-4830-9e60-c77f7a9bf414.png)
 
-5. Open a gitbash session and type java -version to verify installed correctly
+6. Open a gitbash session and type java -version to verify installed correctly
 ![image](https://user-images.githubusercontent.com/100067284/154913056-50d05969-7e4f-4019-935f-b8f8d99aa54a.png)
 
-6. Download the Gradle binary 6.7 here:
+7. Download the Gradle binary 6.7 here:
 https://gradle.org/next-steps/?version=6.7&format=bin
 
-7. Extract the contents of the downloaded zip to a folder, in this example we extract to C:\build\gradle-6-7 for the purposes of configuration and system variables.
+8. Extract the contents of the downloaded zip to a folder, in this example we extract to C:\build\gradle-6-7 for the purposes of configuration and system variables.
 
-8. Just like we did with Java setup, please click your Windows Start Menu, type 'environment' and select 'Edit the system environment variables'. This time we will add a User variable by editing the PATH.
+9. Just like we did with Java setup, please click your Windows Start Menu, type 'environment' and select 'Edit the system environment variables'. This time we will add a User variable by editing the PATH.
 
 ![image](https://user-images.githubusercontent.com/100067284/154914673-57e80587-cc75-4865-9442-0d3a412ca8b9.png)
 
-9. Then select New and add the a new User variable for the location of your C:\build\gradle-6.7\bin folder.
+10. Then select New and add the a new User variable for the location of your C:\build\gradle-6.7\bin folder.
 ![image](https://user-images.githubusercontent.com/100067284/154915083-27c69fda-8b88-4eeb-a803-2585c526ca58.png)
 
-10. Open a new Gitbash terminal and type gradle -v to verify install was successful.
+11. Open a new Gitbash terminal and type gradle -v to verify install was successful.
 ![image](https://user-images.githubusercontent.com/100067284/154916489-d957a59d-c449-4e7c-a27e-a629e813a07f.png)
 
