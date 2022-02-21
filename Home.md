@@ -104,3 +104,13 @@ You should then see the following summary, as well as be able to scroll up the l
 
 Test reports will output to C:/projects/karate_skeleton/build/karate-reports/karate-summary.html
 
+### Option 2 - The Gradle Runtime Method
+This is just in the event you have issues running via the gradle wrapper task:
+
+From the karate_skeleton/ folder run the following command. 
+<pre>
+gradle clean test -Dkarate.options"--tags @OpenWeather classpath:features" -Dkarate.env=myEnv -i
+</pre>
+
+Output and reporting should be identical to the behaviour covered in Option 1:
+
