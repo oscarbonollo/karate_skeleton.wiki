@@ -83,7 +83,7 @@ The project should download successfully and will now be ready for import into I
 10) Test reports will be automatically generated at target/karate-reports/karate-summary.html. Right click on the file in IntelliJ and open in Google Chrome for best results.
 
 ## Advanced Runtime / Commandline / CICD Options
-Because we have included the gradle wrapper, you should technically not need to install Gradle to make this work however, if the Gradle wrapper task fails for whatever reason please use the 'Gradle Method' in option 2.
+If the Gradle wrapper task fails for whatever reason please use the 'Gradle Method' in option 2.
 
 This is also where we will show off the use of Annotations to run a particular feature file, or tests within a feature file:
 
