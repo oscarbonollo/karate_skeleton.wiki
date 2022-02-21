@@ -35,7 +35,7 @@ https://gradle.org/next-steps/?version=6.7&format=bin
 
 ![image](https://user-images.githubusercontent.com/100067284/154914673-57e80587-cc75-4865-9442-0d3a412ca8b9.png)
 
-8 Then select New and add the a new User variable for the location of your C:\build\gradle-6.7\bin folder.
+8. Then select New and add the a new User variable for the location of your C:\build\gradle-6.7\bin folder.
 ![image](https://user-images.githubusercontent.com/100067284/154915083-27c69fda-8b88-4eeb-a803-2585c526ca58.png)
 
 
