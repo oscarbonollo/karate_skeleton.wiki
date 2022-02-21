@@ -53,5 +53,10 @@ Extract the contents of the downloaded zip to a folder, in this example we extra
 
 2) Clone the karate_skeleton master branch by running the following command inside your projects folder:
 <pre>
-got clone https://github.com/oscarbonollo/karate_skeleton.git
+git clone https://github.com/oscarbonollo/karate_skeleton.git
 </pre>
+
+The project should download successfully and will now be ready for import into IntelliJ
+![image](https://user-images.githubusercontent.com/100067284/154918831-72ec39e9-6929-4655-8ad7-75362a1d4b5e.png)
+
+3) Open your IntelliJ, and click on Open -> double click on the location of your karate_skeleton/ folder.
