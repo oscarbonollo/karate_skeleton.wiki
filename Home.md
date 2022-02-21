@@ -24,7 +24,8 @@ https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows
 Download and install Amazon Corretto JDK11 here:
 https://corretto.aws/downloads/latest/amazon-corretto-11-x64-windows-jdk.msi
 
-In your Windows System Environment variables, verify your JAVA_HOME is set correctly to the location that Amazon Corretto 8 was installed as below: If this has not been added, please choose NEW and add it as below.
+In your Windows System Environment variables, verify your JAVA_HOME is set correctly to the location that Amazon Corretto 8 was installe. If this has not been added, please choose NEW and add it as below.
+
 ![image](https://user-images.githubusercontent.com/100067284/154906673-bbffffc1-3669-4624-b9a8-6d69a36f22bd.png)
 
 Verify your JAVA_HOME is set correctly in your Windows System Variables: If this has not been added, please choose NEW and add it as below to your correct drive and install path as below:
