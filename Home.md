@@ -31,8 +31,10 @@ https://gradle.org/next-steps/?version=6.7&format=bin
 
 6. Extract the contents of the downloaded zip to a folder, in this example we extract to C:\build\gradle-6-7 for the purposes of configuration and system variables.
 
-7. Just like we did with Java setup, please click your Windows Start Menu, type 'environment' and select 'Edit the system environment variables'. This time we will add a User variable, instead of a System variable. Under User Variables please select Path then Edit
+7. Just like we did with Java setup, please click your Windows Start Menu, type 'environment' and select 'Edit the system environment variables'. This time we will add a User variable, instead of a System variable. Under User Variables please select Path then Edit.
 ![image](https://user-images.githubusercontent.com/100067284/154913857-504de260-ce1a-42f6-90f5-9309d66f2eb6.png)
+
+
 
 
 
