@@ -8,9 +8,9 @@ This framework was built on a 64 bit Windows 10 Machine latest 21H2 using:
 Recommend using your own personal Windows machine rather than something tied down to a corporate network as this could cause issues with dependencies and runtime issues (or potentially access to your environment variables)
 
 ## Pre-requisites and installation
-Download Amazon Corretto JDK11 here:
+1. Download Amazon Corretto JDK11 here:
 https://corretto.aws/downloads/latest/amazon-corretto-11-x64-windows-jdk.msi
 
-When you install please be sure to enable setup JAVA_HOME and PATH options if they are not enabled by default:
+2. When you install please be sure to enable setup JAVA_HOME and PATH options if they are not enabled by default:
 ![image](https://user-images.githubusercontent.com/100067284/154906673-bbffffc1-3669-4624-b9a8-6d69a36f22bd.png)
 
