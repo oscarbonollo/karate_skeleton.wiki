@@ -40,7 +40,7 @@ https://gradle.org/next-steps/?version=6.7&format=bin
 
 9. Just like we did with Java setup, please click your Windows Start Menu, type 'environment' and select 'Edit the system environment variables'. This time we will add a User variable by editing the PATH.
 
-![image](https://user-images.githubusercontent.com/100067284/154914673-57e80587-cc75-4865-9442-0d3a412ca8b9.png)
+![image](https://user-images.githubusercontent.com/100067284/154917468-551871b8-4220-4dd5-9206-c90a8e75596e.png
 
 10. Then select New and add the a new User variable for the location of your C:\build\gradle-6.7\bin folder.
 ![image](https://user-images.githubusercontent.com/100067284/154915083-27c69fda-8b88-4eeb-a803-2585c526ca58.png)
