@@ -11,8 +11,8 @@ Tests are built using Karate's implementation of Cucumber/Gherkin with Annotatio
 Main test folder location is at:
 https://github.com/oscarbonollo/karate_skeleton/tree/main/src/test/java/features
 
-Feel free to look at the sample test_openweather.feature file to familiarise yourself with karate's test syntax - this will run as part of our current demo and instructions
-https://github.com/oscarbonollo/karate_skeleton/tree/main/src/test/java/features
+Feel free to look at the sample test_openweather.feature file to familiarise yourself with karate's test syntax - this will run as part of our current demo and instructions:
+https://github.com/oscarbonollo/karate_skeleton/blob/main/src/test/java/features/test_openweather.feature
  
 ## Pre-requisites and installation
 **1)** Download and install Git for Windows Here:
