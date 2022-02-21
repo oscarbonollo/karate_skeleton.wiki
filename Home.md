@@ -68,3 +68,6 @@ The project should download successfully and will now be ready for import into I
 5) Go to the SDK settings below and make sure they are the same as the following image:
 ![image](https://user-images.githubusercontent.com/100067284/154919686-c514f2d0-5a7c-4f8b-84f8-e4b4a765bd09.png)
 
+6) Go to the Build menu in IntelliJ and select the Build option as below:
+![image](https://user-images.githubusercontent.com/100067284/154920026-55e0654b-ee10-40f0-84a5-aa3d5ae72968.png)
+
