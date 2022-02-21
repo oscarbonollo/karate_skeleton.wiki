@@ -34,7 +34,7 @@ https://gradle.org/next-steps/?version=6.7&format=bin
 7. Just like we did with Java setup, please click your Windows Start Menu, type 'environment' and select 'Edit the system environment variables'.
  
 ![image](https://user-images.githubusercontent.com/100067284/154914211-a12f9627-741a-482f-9c37-0ba265c673b2.png)
-
+Make sure you set a User Variable, instead of System Variable here.
 
 
 
