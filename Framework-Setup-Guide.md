@@ -20,5 +20,7 @@ https://corretto.aws/downloads/latest/amazon-corretto-11-x64-windows-jdk.msi
 2. When you install please be sure to enable setup JAVA_HOME and PATH options if they are not enabled by default:
 ![image](https://user-images.githubusercontent.com/100067284/154906673-bbffffc1-3669-4624-b9a8-6d69a36f22bd.png)
 
-3. Verify your JAVA_HOME is set correctly in your Windows System Variables: If this has not been added, please choose NEW and add it as below to your correct drive and install path. 
+3. Verify your JAVA_HOME is set correctly in your Windows System Variables: If this has not been added, please choose NEW and add it as below to your correct drive and install path as below:
+![image](https://user-images.githubusercontent.com/100067284/154909543-523e87e3-8819-4830-9e60-c77f7a9bf414.png)
+
 
