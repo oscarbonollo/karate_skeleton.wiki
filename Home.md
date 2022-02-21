@@ -90,7 +90,7 @@ This is also where we will show off the use of Annotations to run a particular f
 ### Option 1 - The Gradle Wrapper Method
 Open a new gitbash terminal, and type the following command inside your karate_skeleton/ folder
 <pre>
-gradle wrapper --gradle-version 6.7^C-distribution-type all
+gradle wrapper --gradle-version 6.7 --distribution-type all
 </pre>
 
 Once this is completed, then run the project using the gradle wrapper bundled with the project from now on:
