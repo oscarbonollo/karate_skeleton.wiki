@@ -74,7 +74,7 @@ The project should download successfully and will now be ready for import into I
 7) The build should succeed - some packages may download before hand so give it a chance to index and finish before doing so.
 ![image](https://user-images.githubusercontent.com/100067284/154920252-222d37b0-7fb0-4a49-bd5a-735acd130de8.png)
 
-8) Go to the src/test/java/core/KarateRunner.Java class and right click on it then select Run
+8) Go to the src/test/java/core/KarateRunner.Java class and right click on it then select 'Run KarateRunner'
 ![image](https://user-images.githubusercontent.com/100067284/154920735-571e7241-6a92-4461-9f7a-bf44255c29ac.png)
 
 
