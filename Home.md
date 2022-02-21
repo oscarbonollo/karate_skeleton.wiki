@@ -27,13 +27,12 @@ https://corretto.aws/downloads/latest/amazon-corretto-11-x64-windows-jdk.msi
 ![image](https://user-images.githubusercontent.com/100067284/154913056-50d05969-7e4f-4019-935f-b8f8d99aa54a.png)
 
 5. Download the Gradle binary 6.7 here:
-https://gradle.org/releases/
+https://gradle.org/next-steps/?version=6.7&format=bin
 
 6. Extract the contents of the downloaded zip to a folder, in this example we extract to C:\build\gradle-6-7 for the purposes of configuration and system variables.
 
-Just like we did with Java setup, please click your Windows Start Menu, type 'environment' and select 'Edit the system environment variables'.
+7. Just like we did with Java setup, please click your Windows Start Menu, type 'environment' and select 'Edit the system environment variables'. This time we will add a User variable, instead of a System variable. Under User Variables please select Path then Edit
+![image](https://user-images.githubusercontent.com/100067284/154913857-504de260-ce1a-42f6-90f5-9309d66f2eb6.png)
 
-This time we will add a User variable, instead of a System variable.
 
-Under User Variables please select Path then Edit
 
