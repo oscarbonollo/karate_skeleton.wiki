@@ -71,6 +71,6 @@ The project should download successfully and will now be ready for import into I
 6) Go to the Build menu in IntelliJ and select the Build option as below:
 ![image](https://user-images.githubusercontent.com/100067284/154920079-4251b87e-2ac5-4b12-8b7a-a93a6d12b070.png)
 
-The build should succeed (some packages may download before hand)
+7) The build should succeed (some packages may download before hand)
 ![image](https://user-images.githubusercontent.com/100067284/154920252-222d37b0-7fb0-4a49-bd5a-735acd130de8.png)
 
