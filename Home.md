@@ -68,7 +68,7 @@ The project should download successfully and will now be ready for import into I
 5) Go to the SDK settings below and make sure they are the same as the following image:
 ![image](https://user-images.githubusercontent.com/100067284/154919686-c514f2d0-5a7c-4f8b-84f8-e4b4a765bd09.png)
 
-6) Open File -> Settings and search for 'Gradle'. Please make sure the runner is 'IntalliJ' and the settings match as below:
+6) Open File -> Settings and search for 'Gradle'. Please make sure the runner is 'IntelliJ Idea' and the settings match as below:
 ![image](https://user-images.githubusercontent.com/100067284/155040747-fc4cffb7-3a42-41f6-8629-cb5dd0f1f801.png)
 
 
