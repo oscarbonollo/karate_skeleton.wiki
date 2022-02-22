@@ -68,19 +68,23 @@ The project should download successfully and will now be ready for import into I
 5) Go to the SDK settings below and make sure they are the same as the following image:
 ![image](https://user-images.githubusercontent.com/100067284/154919686-c514f2d0-5a7c-4f8b-84f8-e4b4a765bd09.png)
 
-6) Go to the Build menu in IntelliJ and select the Build option as below:
+6) Open File -> Settings and search for 'Gradle'. Please make sure the runner is 'IntalliJ' and the settings match as below:
+![image](https://user-images.githubusercontent.com/100067284/155040747-fc4cffb7-3a42-41f6-8629-cb5dd0f1f801.png)
+
+
+7) Go to the Build menu in IntelliJ and select the Build option as below:
 ![image](https://user-images.githubusercontent.com/100067284/154920079-4251b87e-2ac5-4b12-8b7a-a93a6d12b070.png)
 
-7) The build should succeed - some packages may download before hand so give it a chance to index and finish before doing so.
+8) The build should succeed - some packages may download before hand so give it a chance to index and finish before doing so.
 ![image](https://user-images.githubusercontent.com/100067284/154920252-222d37b0-7fb0-4a49-bd5a-735acd130de8.png)
 
-8) Go to the src/test/java/core/KarateRunner.Java class and right click on it then select 'Run KarateRunner'
+9) Go to the src/test/java/core/KarateRunner.Java class and right click on it then select 'Run KarateRunner'
 ![image](https://user-images.githubusercontent.com/100067284/154920735-571e7241-6a92-4461-9f7a-bf44255c29ac.png)
 
-9) IntelliJ should automatically detect that you have Junit5 tests associated with this Class, and run as below with all three tests passing:
+10) IntelliJ should automatically detect that you have Junit5 tests associated with this Class, and run as below with all three tests passing:
 ![image](https://user-images.githubusercontent.com/100067284/154921173-53321cb2-2e44-4f6c-8eeb-b3c6896dfbfc.png)
 
-10) Test reports will be automatically generated at target/karate-reports/karate-summary.html. Right click on the file in IntelliJ and open in Google Chrome for best results.
+11) Test reports will be automatically generated at target/karate-reports/karate-summary.html. Right click on the file in IntelliJ and open in Google Chrome for best results.
 
 ## Advanced Runtime / Commandline / CICD Options
 If the Gradle wrapper task fails for whatever reason please use the 'Gradle Method' in option 2.
