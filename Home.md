@@ -1,5 +1,5 @@
 ## About
-This API test framework was built on a 64 bit Windows 10 Machine latest 21H2 using:
+This test framework was built on a 64 bit Windows 10 Machine latest 21H2 using:
 - Amazon Corretto JDK17
 - Gradle 8.2.1 (for runtime, just in case)
 - IntelliJ IDEA Community or Enterprise
